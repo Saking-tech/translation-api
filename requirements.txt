@@ -1,0 +1,12 @@
+# FastAPI and web framework
+fastapi
+uvicorn
+
+# AI/ML dependen
+groq
+
+# Environment var
+python-dotenv
+
+# Additional util
+typing-extensions
